@@ -9853,12 +9853,6 @@
 		(uuid "42184262-2d92-4f73-82ed-d4a81b24fa02")
 	)
 	(junction
-		(at 274.32 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "46342ff8-8d2f-4c89-95b8-d07a1c37e3a2")
-	)
-	(junction
 		(at 87.63 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -14018,16 +14012,6 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 132.08) (xy 280.67 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1cef35b-4a67-4e8f-a68a-b46ffe1ae9c3")
-	)
-	(wire
-		(pts
 			(xy 256.54 104.14) (xy 256.54 106.68)
 		)
 		(stroke
@@ -14957,6 +14941,16 @@
 		)
 		(uuid "c952de8b-2497-4843-9ac9-7d5554999a94")
 	)
+	(label "BUCK_5V"
+		(at 274.32 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cf47381c-579c-475d-967b-cedec80b9065")
+	)
 	(label "ESP32_GPIO17"
 		(at 73.66 124.46 180)
 		(effects
@@ -15497,7 +15491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 165.1 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -15999,7 +15993,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12cfbaa6-ea96-4177-83ec-21d39f03c4bc")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR043"
 			(at 119.38 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -16060,7 +16054,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR044")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -16445,7 +16439,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18a5f1ae-a95e-42c4-a91d-cae58c254b55")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR033"
 			(at 24.13 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -16505,7 +16499,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR034")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -19056,7 +19050,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "413e076c-e9e8-4b77-a376-1df0c3fb1f2a")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR039"
 			(at 83.82 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -19117,7 +19111,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR040")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -19135,7 +19129,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41922212-b681-46c2-9de5-9faf5c307b54")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR028"
 			(at 238.76 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -19196,7 +19190,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR029")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -19570,7 +19564,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ab4040f-7ae3-458f-ab2e-25b9df3a2079")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR034"
 			(at 281.94 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19631,7 +19625,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR035")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -20134,7 +20128,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "559e1e8f-0b5d-4489-8ee1-9e644012910f")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR031"
 			(at 88.9 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -20195,7 +20189,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR032")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -20689,7 +20683,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c437570-2fd6-46a4-a259-53d6c877b747")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR038"
 			(at 83.82 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -20749,7 +20743,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR039")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -21164,7 +21158,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66943357-c278-4034-bb28-e0cd8fa36e37")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR030"
 			(at 86.36 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -21225,7 +21219,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR031")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -21243,7 +21237,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67c7ce32-e0d8-4513-82a7-e92b414b54a7")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR042"
 			(at 173.99 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -21304,7 +21298,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR043")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -21942,8 +21936,8 @@
 				)
 			)
 		)
-		(property "Value" "MMSZ15T1G"
-			(at 96.012 33.274 90)
+		(property "Value" "MMSZ5245BT1G"
+			(at 96.52 35.052 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21963,7 +21957,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mmsz2v4t1-d.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mmsz5221bt1-d.pdf"
 			(at 88.9 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -23043,7 +23037,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7659cdec-c74e-4bf0-b13a-74bc8db69586")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR040"
 			(at 137.16 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -23104,7 +23098,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR041")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -23415,7 +23409,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "797931b2-0f55-48f2-87bc-d05523c92885")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR029"
 			(at 198.12 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -23475,7 +23469,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR030")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -23832,7 +23826,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d3d9097-5f5a-4380-98d1-050f15ac7035")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR035"
 			(at 229.87 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -23893,7 +23887,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR036")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -25427,7 +25421,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94804d94-3fc5-4826-9051-8a01d31cefd7")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR027"
 			(at 119.38 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -25487,7 +25481,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR028")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -26376,83 +26370,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 280.67 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a58f4567-4a88-49dc-aaa4-c960ccf5783c")
-		(property "Reference" "#PWR027"
-			(at 280.67 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 281.178 128.016 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 280.67 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 280.67 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 280.67 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2e41cbe0-8b11-4e45-8383-38430133253a")
-		)
-		(instances
-			(project "lumenlab-pcb-v2"
-				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:Earth")
 		(at 167.64 119.38 0)
 		(unit 1)
@@ -26725,7 +26642,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a87a1f84-8ef7-4862-9873-72f2949e99f9")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR041"
 			(at 154.94 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -26786,7 +26703,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR042")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -27649,7 +27566,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0f52f9f-93af-400e-9bd6-fb3ef0182ee0")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR032"
 			(at 17.78 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -27709,7 +27626,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR033")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -27749,7 +27666,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 215.9 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -28732,7 +28649,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2112a.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2113a.pdf"
 			(at 254 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -29752,7 +29669,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5011790-9389-4e2e-9387-dcd9d71e989c")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR036"
 			(at 95.25 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -29813,7 +29730,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR037")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -32430,7 +32347,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa2a8e00-74a3-4e3f-9197-217b37908a82")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR037"
 			(at 172.72 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -32491,7 +32408,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR038")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)

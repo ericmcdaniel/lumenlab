@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/lumenlab-logo-v2.jpg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/lumenlab-logo-v2.jpg">
-    <img alt="LumenLab Logo" src="assets/lumenlab-logo-v2.jpg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v2/lumenlab-logo-v2.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/v2/lumenlab-logo-v2.png">
+    <img alt="LumenLab Logo" src="assets/v2/lumenlab-logo-v2.png">
   </picture>
 </p>
 <p align="center">Transforming pixels into a playground</p>

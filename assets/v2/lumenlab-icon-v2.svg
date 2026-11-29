@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="52.189999mm"
+   height="46.419998mm"
+   viewBox="0 0 52.189981 46.419998"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="lumenlab-icon-v2.svg"
+   inkscape:export-filename="lumenlab-icon-v2.png"
+   inkscape:export-xdpi="100"
+   inkscape:export-ydpi="100"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="2"
+     inkscape:cx="43.25"
+     inkscape:cy="47.75"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1"
+     inkscape:export-bgcolor="#ffffff00" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch3"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#191919;stop-opacity:1;"
+         offset="0"
+         id="stop3" />
+    </linearGradient>
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="34.233851 : 28.127483 : 1"
+       inkscape:vp_y="0 : 999.99991 : 0"
+       inkscape:vp_z="196.00016 : 19.919999 : 1"
+       inkscape:persp3d-origin="97.999977 : 11.086666 : 1"
+       id="perspective5" />
+    <rect
+       x="18.471361"
+       y="-634.953"
+       width="727.30981"
+       height="259.75351"
+       id="rect5" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect1"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,2.3030571,0,1 @ F,0,0,1,0,5.5,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect4"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <linearGradient
+       id="swatch2"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#1a1a1a;stop-opacity:1;"
+         offset="0"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="swatch1"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+    </linearGradient>
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect1-4"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,2.4107433,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect1-5"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect1-5-2"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
+  <g
+     inkscape:label="logo"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline">
+    <path
+       sodipodi:type="star"
+       style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#1a1a1a;stroke-width:1.35081;stroke-dasharray:none;stroke-opacity:1"
+       id="path1"
+       inkscape:flatsided="true"
+       sodipodi:sides="6"
+       sodipodi:cx="54.62989"
+       sodipodi:cy="-0.84189904"
+       sodipodi:r1="13.147223"
+       sodipodi:r2="0"
+       sodipodi:arg1="-2.0943951"
+       sodipodi:arg2="-1.5707963"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m 48.056279,-12.227729 13.147223,0 6.573612,11.38582999 -6.573612,11.38582901 -13.147223,0 -6.573612,-11.38582907 z"
+       inkscape:transform-center-x="-0.93522634"
+       inkscape:transform-center-y="-1.4825688"
+       transform="matrix(1.8717987,0,0,1.9235787,-76.140245,24.841393)" />
+    <path
+       id="rect2"
+       style="fill:#1a1a1a;fill-opacity:1;stroke:#ffffff;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:label="game-controller-body"
+       d="m 15.482214,27.42818 v 0.0031 c -1.930042,0.02513 -3.75304,1.51844 -4.516003,3.944463 -0.911293,2.897672 -2.6715855,8.039926 -1.2262828,10.841198 0.1420567,0.275334 0.3025448,0.536947 0.4800748,0.780831 0.785838,1.079559 2.780759,2.04945 3.947046,1.919263 0.508484,-0.05676 1.005062,-0.214636 1.471745,-0.464055 0.846205,-0.302708 1.679659,-0.838646 2.420007,-1.604036 l 1.858285,-1.920813 h 12.508797 l 1.869653,1.932699 c 0.543171,0.561542 1.136056,0.999537 1.747697,1.312581 1.21472,0.843306 2.696605,1.031074 4.080371,0.358118 1.860903,-0.904999 3.002922,-3.102796 3.045809,-5.478736 0.025,-1.385036 -0.673371,-3.461405 -1.072802,-4.731494 L 41.170052,31.374192 C 40.397654,28.918169 38.538659,27.418333 36.582218,27.42973 v -0.0015 z" />
+    <path
+       id="rect3"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:0.269804"
+       inkscape:label="game-controller-dpad"
+       d="m 16.855257,31.822227 c -0.1662,0 -0.30024,0.13404 -0.30024,0.30024 v 1.720825 h -1.744079 c -0.1662,0 -0.300241,0.133523 -0.300241,0.299723 v 1.650029 c 0,0.1662 0.134041,0.30024 0.300241,0.30024 h 1.744079 v 1.648478 c 0,0.1662 0.13404,0.30024 0.30024,0.30024 h 1.650029 c 0.1662,0 0.299723,-0.13404 0.299723,-0.30024 v -1.648478 h 1.625224 c 0.1662,0 0.30024,-0.13404 0.30024,-0.30024 v -1.650029 c 0,-0.1662 -0.13404,-0.299723 -0.30024,-0.299723 h -1.625224 v -1.720825 c 0,-0.1662 -0.133523,-0.30024 -0.299723,-0.30024 z" />
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.264999"
+       id="path3"
+       cx="34.384674"
+       cy="34.736271"
+       inkscape:label="game-controller-button"
+       r="2.4000001" />
+  </g>
+  <g
+     id="g11"
+     inkscape:label="led"
+     transform="matrix(0.99467821,0,0,1.144776,0.07307733,-4.4742582)">
+    <path
+       id="path10"
+       style="fill:#ffcc00;stroke:#1a1a1a;stroke-width:1.96044;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       d="m 26.000193,8.6142773 a 6.5516773,7.1476262 0 0 0 -6.552033,7.1475997 6.5516773,7.1476262 0 0 0 0.01694,0.511362 c -0.01091,0.06986 -0.01694,0.144314 -0.01694,0.22162 v 6.767566 c 0,0.406131 0.162502,0.732982 0.364147,0.732982 h 12.375389 c 0.201646,0 0.364148,-0.326851 0.364148,-0.732982 v -6.767566 c 0,-0.07729 -0.0062,-0.15176 -0.01694,-0.22162 a 6.5516773,7.1476262 0 0 0 0.01694,-0.511362 6.5516773,7.1476262 0 0 0 -6.551651,-7.1475997 z"
+       inkscape:label="led-bulb-cap" />
+    <rect
+       style="fill:#1a1a1a;fill-opacity:1;stroke:#1a1a1a;stroke-width:1.64601;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect11"
+       width="14.823438"
+       height="0.99796182"
+       x="18.546867"
+       y="23.869514"
+       inkscape:label="led-bulb-base"
+       ry="0.0012735896" />
+    <rect
+       style="fill:#1a1a1a;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect13"
+       width="1.5"
+       height="5.4359999"
+       x="23.002552"
+       y="25"
+       ry="0.0011984882"
+       inkscape:label="led-bulb-anode" />
+    <rect
+       style="fill:#1a1a1a;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect13-2"
+       width="1.5"
+       height="5.4359999"
+       x="27.241285"
+       y="25"
+       ry="0.0011984882"
+       inkscape:label="led-bulb-cathode" />
+    <rect
+       style="fill:#f9f9f9;stroke:#000000;stroke-width:0;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       id="rect12"
+       width="2.2218177"
+       height="5.0635533"
+       x="26.333294"
+       y="-7.2433176"
+       rx="1.2343432"
+       ry="1.2658883"
+       transform="matrix(0.77143578,0.63630719,-0.64185142,0.76682903,0,0)"
+       inkscape:label="led-bulb-reflection"
+       inkscape:transform-center-x="0.56102226"
+       inkscape:transform-center-y="-0.74999709" />
+  </g>
+</svg>

@@ -3746,190 +3746,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "1_Vendor_SMAJ15CA-tvs-diode:SMAJ15CA"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 6.35 3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "SMAJ15CA"
-				(at 6.35 -2.794 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "2_Vendor_SMAJ15CA:SMASeries_LTF-M"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "SMAJ15CA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SMAJ15CA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SMASeries_LTF SMASeries_LTF-M SMASeries_LTF-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SMAJ15CA_1_1"
-				(polyline
-					(pts
-						(xy 4.572 1.016) (xy 4.572 -1.016) (xy 6.35 0) (xy 4.572 1.016)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.35 0) (xy 6.35 1.016) (xy 6.096 1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.35 0) (xy 6.35 -1.016) (xy 6.604 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.35 0) (xy 8.128 1.016) (xy 8.128 -1.016) (xy 6.35 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 0)
-					(length 1.905)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 0 180)
-					(length 1.905)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "1_Vendor_SN74AHC1G125DBVR:SN74AHC1G125DBVR"
 			(pin_names
 				(offset 1.016)
@@ -9853,12 +9669,6 @@
 		(uuid "42184262-2d92-4f73-82ed-d4a81b24fa02")
 	)
 	(junction
-		(at 274.32 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "46342ff8-8d2f-4c89-95b8-d07a1c37e3a2")
-	)
-	(junction
 		(at 87.63 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10027,6 +9837,12 @@
 		(uuid "97d63b74-ece7-40b1-8b7c-67631ae9d49b")
 	)
 	(junction
+		(at 48.26 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a6babc7-9dce-4b86-a7a1-a6bdfc86762f")
+	)
+	(junction
 		(at 170.18 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10175,12 +9991,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe23c81d-9e1e-4f80-845b-4207cb9caba7")
-	)
-	(junction
-		(at 48.26 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "feb2580f-72f9-453a-9efd-4861f2db279d")
 	)
 	(no_connect
 		(at 104.14 146.05)
@@ -10379,16 +10189,6 @@
 			(type default)
 		)
 		(uuid "0bf02637-e834-438a-a8b6-b195b1724106")
-	)
-	(wire
-		(pts
-			(xy 62.23 30.48) (xy 58.42 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c6e5ede-99f8-44e4-99d6-7e3c455c8944")
 	)
 	(wire
 		(pts
@@ -11004,7 +10804,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 55.88) (xy 278.13 55.88)
+			(xy 265.43 55.88) (xy 280.67 55.88)
 		)
 		(stroke
 			(width 0)
@@ -11071,6 +10871,16 @@
 			(type default)
 		)
 		(uuid "3d1bbc73-6151-4795-b360-9ebc8e9e887f")
+	)
+	(wire
+		(pts
+			(xy 57.15 30.48) (xy 60.96 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d755022-5865-406e-8b83-8ce9bb9be53f")
 	)
 	(wire
 		(pts
@@ -11837,7 +11647,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 53.34) (xy 274.32 53.34)
+			(xy 265.43 53.34) (xy 275.59 53.34)
 		)
 		(stroke
 			(width 0)
@@ -12327,6 +12137,16 @@
 			(type default)
 		)
 		(uuid "922040b0-333f-4b52-9692-b46190ca1d71")
+	)
+	(wire
+		(pts
+			(xy 48.26 25.4) (xy 66.04 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9303b62a-5198-418f-a484-733450242521")
 	)
 	(wire
 		(pts
@@ -12863,7 +12683,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 33.02) (xy 62.23 30.48)
+			(xy 60.96 33.02) (xy 60.96 30.48)
 		)
 		(stroke
 			(width 0)
@@ -13003,7 +12823,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 60.96) (xy 278.13 60.96)
+			(xy 265.43 60.96) (xy 280.67 60.96)
 		)
 		(stroke
 			(width 0)
@@ -13276,16 +13096,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 25.4) (xy 66.04 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7e4e5fe-574b-4ab9-9ca9-dfd7d9b621c8")
-	)
-	(wire
-		(pts
 			(xy 60.96 57.15) (xy 60.96 53.34)
 		)
 		(stroke
@@ -13376,7 +13186,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 60.96) (xy 278.13 62.23)
+			(xy 280.67 60.96) (xy 280.67 62.23)
 		)
 		(stroke
 			(width 0)
@@ -13406,7 +13216,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 30.48) (xy 50.8 30.48)
+			(xy 48.26 30.48) (xy 52.07 30.48)
 		)
 		(stroke
 			(width 0)
@@ -13837,6 +13647,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 25.4) (xy 48.26 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7d60418-5e17-4d21-97b7-8d0c8aa74584")
+	)
+	(wire
+		(pts
 			(xy 60.96 62.23) (xy 60.96 63.5)
 		)
 		(stroke
@@ -13847,7 +13667,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 54.61) (xy 278.13 55.88)
+			(xy 280.67 54.61) (xy 280.67 55.88)
 		)
 		(stroke
 			(width 0)
@@ -14015,16 +13835,6 @@
 			(type default)
 		)
 		(uuid "f1421df0-2667-46db-9aa3-3030ad10776a")
-	)
-	(wire
-		(pts
-			(xy 274.32 132.08) (xy 280.67 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1cef35b-4a67-4e8f-a68a-b46ffe1ae9c3")
 	)
 	(wire
 		(pts
@@ -14418,7 +14228,7 @@
 		(uuid "4191bfd2-7687-4866-8185-1f463f61b7d4")
 	)
 	(label "BUCK_5V"
-		(at 274.32 53.34 180)
+		(at 273.05 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14957,6 +14767,16 @@
 		)
 		(uuid "c952de8b-2497-4843-9ac9-7d5554999a94")
 	)
+	(label "BUCK_5V"
+		(at 274.32 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cf47381c-579c-475d-967b-cedec80b9065")
+	)
 	(label "ESP32_GPIO17"
 		(at 73.66 124.46 180)
 		(effects
@@ -15152,7 +14972,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 22UF 16V X7R 1210"
 			(at 161.29 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -15164,6 +14984,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 161.29 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 161.29 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL32B226MOJNNNE"
+			(at 161.29 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 161.29 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1210"
 			(at 161.29 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -15243,7 +15107,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 167.64 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -15255,6 +15119,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 167.64 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 167.64 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 167.64 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 167.64 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 167.64 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -15287,12 +15195,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "043e83a0-2841-4087-8a07-50546da09129")
-		(property "Reference" "TP5"
+		(property "Reference" "TP6"
 			(at 16.002 161.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15359,13 +15267,24 @@
 				)
 			)
 		)
+		(property "Type" ""
+			(at 17.78 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a002550e-a89e-4823-86ac-e8d3d93a08e4")
 		)
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "TP5")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -15426,7 +15345,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 73.66 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -15438,6 +15357,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 73.66 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 73.66 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 73.66 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 73.66 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 73.66 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -15497,7 +15460,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 165.1 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -15519,7 +15482,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 10UF 6.3V X7R 0805"
 			(at 165.1 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -15531,6 +15494,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR70J106KA73L"
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
 			(at 165.1 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -15611,7 +15618,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 257.81 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15623,6 +15630,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 257.81 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 257.81 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 257.81 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 257.81 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 257.81 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -15703,7 +15754,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 224.79 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -15715,6 +15766,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 224.79 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 224.79 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 224.79 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 224.79 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 224.79 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -15793,7 +15888,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 100K OHM 1% 1/10W 0603"
 			(at 80.01 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -15805,6 +15900,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 80.01 29.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 80.01 29.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT100K"
+			(at 80.01 29.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 80.01 29.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 80.01 29.21 90)
 			(hide yes)
 			(show_name no)
@@ -15999,7 +16138,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12cfbaa6-ea96-4177-83ec-21d39f03c4bc")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR043"
 			(at 119.38 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -16060,7 +16199,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR044")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -16121,7 +16260,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 31.75 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16133,6 +16272,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 31.75 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 31.75 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 31.75 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 31.75 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 31.75 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -16179,7 +16362,7 @@
 				)
 			)
 		)
-		(property "Value" "MAX98357AETE_T"
+		(property "Value" "MAX98357A"
 			(at 261.874 139.954 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16212,7 +16395,7 @@
 				)
 			)
 		)
-		(property "Description" "Audio Amp Speaker 1-CH Mono Class-D 16-Pin TQFN EP T/R"
+		(property "Description" "IC AUDIO AMP D 16-TQFN"
 			(at 262.89 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16236,7 +16419,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Package" "TQFN-16 Maxim"
+		(property "Package" "16-TQFN (3x3)"
 			(at 262.89 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16285,6 +16468,39 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 262.89 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 262.89 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MAX98357AETE+T"
+			(at 262.89 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices Inc./Maxim Integrated"
 			(at 262.89 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -16445,7 +16661,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18a5f1ae-a95e-42c4-a91d-cae58c254b55")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR033"
 			(at 24.13 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -16505,7 +16721,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR034")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -16592,7 +16808,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 278.13 62.23 0)
+		(at 280.67 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16603,7 +16819,7 @@
 		(fields_autoplaced yes)
 		(uuid "1a8c39b5-0e4e-48fe-81d2-887cc9302b8e")
 		(property "Reference" "#GND06"
-			(at 278.13 68.58 0)
+			(at 280.67 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16614,7 +16830,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 278.13 67.31 0)
+			(at 280.67 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16625,7 +16841,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 278.13 62.23 0)
+			(at 280.67 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16636,7 +16852,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 278.13 62.23 0)
+			(at 280.67 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16647,7 +16863,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 278.13 62.23 0)
+			(at 280.67 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16758,7 +16974,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "1c1f9140-1a09-4aa3-aee0-ac5eba5d1d6d")
 		(property "Reference" "H1"
 			(at 15.24 179.832 0)
@@ -16816,6 +17032,17 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 16.51 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 16.51 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -16893,7 +17120,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 4.7UF 16V X7R 1206"
 			(at 38.1 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -16905,6 +17132,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 38.1 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 38.1 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31B475KOHNFNE"
+			(at 38.1 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 38.1 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
 			(at 38.1 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -17143,7 +17414,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 1K OHM 1% 1/10W 0603"
 			(at 205.74 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -17155,6 +17426,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 205.74 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 205.74 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT1K00"
+			(at 205.74 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 205.74 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 205.74 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -17237,7 +17552,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MOSFET P-CH 60V 50A TO252"
 			(at 100.33 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -17249,6 +17564,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 100.33 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 100.33 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SUD50P06-15L-E3"
+			(at 100.33 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 100.33 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "TO-252AA (DPAK)"
 			(at 100.33 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -17409,7 +17768,7 @@
 				)
 			)
 		)
-		(property "Description" "Fuse"
+		(property "Description" "FUSE 1206 10A 63VDC SLOW"
 			(at 43.18 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -17421,6 +17780,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 43.18 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 43.18 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "JB12S1002R"
+			(at 43.18 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 43.18 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
 			(at 43.18 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -17659,7 +18062,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 150K OHM 1% 1/10W 0603"
 			(at 276.86 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17671,6 +18074,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 276.86 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 276.86 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT150K"
+			(at 276.86 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 276.86 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 276.86 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -17702,10 +18149,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "2a68ceeb-e3ae-4ee9-8f5e-b4632add6303")
 		(property "Reference" "U6"
 			(at 37.338 122.936 0)
@@ -17763,6 +18210,17 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 41.91 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 41.91 127 0)
 			(hide yes)
 			(show_name no)
@@ -17944,7 +18402,7 @@
 				)
 			)
 		)
-		(property "Description" "MEC 5E single pole normally-open tactile switch"
+		(property "Description" "SWITCH TACTILE SPST-NO 0.05A 12V"
 			(at 165.1 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17956,6 +18414,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 165.1 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 165.1 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TS18-5-25-SL-160-SMT-TR"
+			(at 165.1 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Same Sky (Formerly CUI Devices)"
+			(at 165.1 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "5.2 x 5.2 mm"
 			(at 165.1 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -18042,7 +18544,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 171.45 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -18054,6 +18556,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 171.45 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 171.45 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 171.45 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 171.45 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 171.45 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -18134,7 +18680,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 330 OHM 1% 1/10W 0603"
 			(at 82.55 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -18146,6 +18692,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 82.55 21.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 82.55 21.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT330R"
+			(at 82.55 21.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 82.55 21.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 82.55 21.59 90)
 			(hide yes)
 			(show_name no)
@@ -18251,6 +18841,163 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Small_Filled")
+		(at 54.61 30.48 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "31822508-d614-43a5-a80f-75ce712d9033")
+		(property "Reference" "D1"
+			(at 52.324 32.512 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMAJ15A TVS diode"
+			(at 48.514 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "2_Vendor_SMAJ15CA:SMASeries_LTF-M"
+			(at 54.61 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mmsz5221bt1-d.pdf"
+			(at 54.61 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS DIODE 15VWM 24.4VC DO214AC"
+			(at 54.61 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 54.61 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 54.61 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 54.61 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 54.61 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMAJ15A"
+			(at 54.61 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse Inc."
+			(at 54.61 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "DO-214AC"
+			(at 54.61 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd786485-860c-47bc-a70f-2d41718863ca")
+		)
+		(pin "2"
+			(uuid "6676676e-e6d9-48be-9e67-ce450316e1a8")
+		)
+		(instances
+			(project "lumenlab-pcb-v2"
+				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 29.21 60.96 0)
 		(mirror y)
@@ -18306,7 +19053,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 1K OHM 1% 1/10W 0603"
 			(at 29.21 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -18318,6 +19065,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 29.21 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 29.21 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT1K00"
+			(at 29.21 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 29.21 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 29.21 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -18345,7 +19136,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 278.13 54.61 0)
+		(at 280.67 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18355,7 +19146,7 @@
 		(dnp no)
 		(uuid "3612f3b1-9fa3-47d0-9bcb-d46a62f185f1")
 		(property "Reference" "#PWR09"
-			(at 278.13 58.42 0)
+			(at 280.67 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18366,7 +19157,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 278.13 50.546 0)
+			(at 280.67 50.546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18376,7 +19167,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 278.13 54.61 0)
+			(at 280.67 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18387,7 +19178,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 278.13 54.61 0)
+			(at 280.67 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18398,7 +19189,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 278.13 54.61 0)
+			(at 280.67 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18473,7 +19264,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "FIXED IND 6.8UH 5A 50 MOHM SMD"
 			(at 193.04 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -18485,6 +19276,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 193.04 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 193.04 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MGAH06036R8M-10"
+			(at 193.04 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Laird-Signal Integrity Products"
+			(at 193.04 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "7.0 x 6.6 x 3.1 mm"
 			(at 193.04 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -18531,7 +19366,7 @@
 				)
 			)
 		)
-		(property "Value" "MCP1826ST-3302E/DB"
+		(property "Value" "MCP1826ST"
 			(at 44.958 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18563,7 +19398,7 @@
 				)
 			)
 		)
-		(property "Description" "1000mA, Low-Voltage, Low Quiescent Current LDO Regulator, SOT-223, TO-220, TO-263"
+		(property "Description" "IC REG LINEAR 3.3V 1A SOT-223-3"
 			(at 48.26 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -18575,6 +19410,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 48.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 48.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCP1826ST-3302E/DB"
+			(at 48.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip Technology"
+			(at 48.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOT-223-3"
 			(at 48.26 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -18612,7 +19491,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "38855f90-8663-47a4-8ab7-8eae71eed5f8")
 		(property "Reference" "H4"
 			(at 30.226 179.832 0)
@@ -18681,6 +19560,17 @@
 				)
 			)
 		)
+		(property "Type" ""
+			(at 31.75 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7959037d-b053-4f5c-964a-fc20cc2022e4")
 		)
@@ -18702,7 +19592,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "3d3ef1e3-6d23-47dd-93d9-bf1ddd55ad35")
 		(property "Reference" "H3"
 			(at 25.4 179.832 0)
@@ -18761,6 +19651,17 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 26.67 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 26.67 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -18884,7 +19785,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "400"
+		(property "Value" "402"
 			(at 229.108 52.324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18917,7 +19818,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 402 OHM 1% 1/10W 0603"
 			(at 231.14 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -18929,6 +19830,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 231.14 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 231.14 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FG402R"
+			(at 231.14 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 231.14 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 231.14 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -19007,7 +19952,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.022UF 50V X7R 0603"
 			(at 212.09 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -19019,6 +19964,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 212.09 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 212.09 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B223KB8NNNC"
+			(at 212.09 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 212.09 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 212.09 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -19056,7 +20045,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "413e076c-e9e8-4b77-a376-1df0c3fb1f2a")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR039"
 			(at 83.82 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -19117,7 +20106,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR040")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -19135,7 +20124,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41922212-b681-46c2-9de5-9faf5c307b54")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR028"
 			(at 238.76 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -19196,7 +20185,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR029")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -19257,7 +20246,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 100K OHM 1% 1/10W 0603"
 			(at 265.43 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -19269,6 +20258,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 265.43 22.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 265.43 22.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT100K"
+			(at 265.43 22.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 265.43 22.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 265.43 22.86 90)
 			(hide yes)
 			(show_name no)
@@ -19429,7 +20462,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 113.03 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -19441,6 +20474,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 113.03 190.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 113.03 190.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 113.03 190.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 113.03 190.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 113.03 190.5 90)
 			(hide yes)
 			(show_name no)
@@ -19521,7 +20598,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 132.08 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19533,6 +20610,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 132.08 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 132.08 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 132.08 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 132.08 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 132.08 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19570,7 +20691,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ab4040f-7ae3-458f-ab2e-25b9df3a2079")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR034"
 			(at 281.94 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -19631,7 +20752,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR035")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -19692,7 +20813,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 1K OHM 1% 1/10W 0603"
 			(at 205.74 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -19704,6 +20825,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 205.74 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 205.74 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT1K00"
+			(at 205.74 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 205.74 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 205.74 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -20134,7 +21299,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "559e1e8f-0b5d-4489-8ee1-9e644012910f")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR031"
 			(at 88.9 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -20195,7 +21360,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR032")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -20256,7 +21421,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 22UF 16V X7R 1210"
 			(at 195.58 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -20268,6 +21433,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 195.58 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 195.58 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL32B226MOJNNNE"
+			(at 195.58 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 195.58 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1210"
 			(at 195.58 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -20458,10 +21667,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5b19d00e-f860-45e6-b95e-cc5b08c94585")
 		(property "Reference" "J7"
 			(at 96.52 193.294 0)
@@ -20638,6 +21847,17 @@
 				)
 			)
 		)
+		(property "Type" ""
+			(at 96.52 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "9c8212e0-4120-4710-ac61-e7f2f5ab0ae0")
 		)
@@ -20689,7 +21909,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c437570-2fd6-46a4-a259-53d6c877b747")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR038"
 			(at 83.82 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -20749,7 +21969,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR039")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -20810,7 +22030,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 219.71 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20822,6 +22042,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 219.71 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 219.71 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 219.71 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 219.71 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 219.71 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20901,7 +22165,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 4.7UF 16V X7R 0805"
 			(at 172.72 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -20913,6 +22177,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 172.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 172.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71C475KE51L"
+			(at 172.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 172.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
 			(at 172.72 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -21037,7 +22345,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+		(property "Value" "DX07S016JA1R1500"
 			(at 88.9 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -21070,7 +22378,7 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+		(property "Description" "CONN RCP USB2.0 TYP C 24P SMD RA"
 			(at 88.9 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -21082,6 +22390,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 88.9 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 88.9 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DX07S016JA1R1500"
+			(at 88.9 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JAE Electronics"
+			(at 88.9 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "USB-C, 24-POSITION, RIGHT-ANGLE"
 			(at 88.9 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -21164,7 +22516,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66943357-c278-4034-bb28-e0cd8fa36e37")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR030"
 			(at 86.36 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -21225,7 +22577,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR031")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -21243,7 +22595,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67c7ce32-e0d8-4513-82a7-e92b414b54a7")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR042"
 			(at 173.99 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -21304,7 +22656,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR043")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -21365,7 +22717,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "ANTISULF RES0603 1% 0 OHM"
 			(at 229.87 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -21377,6 +22729,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 229.87 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 229.87 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CAS06F0000CT"
+			(at 229.87 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cal-Chip Electronics, Inc."
+			(at 229.87 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 229.87 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -21408,10 +22804,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "69e664fd-c6af-4002-961d-f2f678828dbf")
 		(property "Reference" "SW1"
 			(at 99.822 16.764 0)
@@ -21468,6 +22864,17 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 92.71 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 92.71 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -21552,7 +22959,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 184.15 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -21564,6 +22971,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 184.15 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 184.15 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 184.15 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 184.15 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 184.15 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -21802,7 +23253,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN MICROSD CARD R/A SMD"
 			(at 273.05 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -21862,6 +23313,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 273.05 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 273.05 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MSD-1-A"
+			(at 273.05 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Same Sky (Formerly CUI Devices)"
+			(at 273.05 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "MICROSD CARD SOCKET"
 			(at 273.05 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -21942,8 +23437,8 @@
 				)
 			)
 		)
-		(property "Value" "MMSZ15T1G"
-			(at 96.012 33.274 90)
+		(property "Value" "15V Zener Diode"
+			(at 96.52 35.052 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21963,7 +23458,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mmsz2v4t1-d.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mmsz5221bt1-d.pdf"
 			(at 88.9 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -21974,7 +23469,7 @@
 				)
 			)
 		)
-		(property "Description" "Diode, small symbol, filled shape"
+		(property "Description" "DIODE ZENER 15V 500MW SOD123"
 			(at 88.9 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -22008,6 +23503,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 88.9 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 88.9 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MMSZ5245BT1G"
+			(at 88.9 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 88.9 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOD-123"
 			(at 88.9 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -22117,12 +23656,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "6d994a9a-4b61-4e8b-8b6a-f4595236ea67")
-		(property "Reference" "TP3"
+		(property "Reference" "TP4"
 			(at 68.834 91.694 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22189,13 +23728,24 @@
 				)
 			)
 		)
+		(property "Type" ""
+			(at 73.66 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f2584d21-73d2-4b82-aaaa-00ba820a0a44")
 		)
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "TP3")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -22254,7 +23804,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 90.9K OHM 1% 1/10W 0603"
 			(at 236.22 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -22266,6 +23816,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 236.22 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 236.22 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT90K9"
+			(at 236.22 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 236.22 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 236.22 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -22344,7 +23938,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 200.66 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -22356,6 +23950,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 200.66 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 200.66 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 200.66 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 200.66 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 200.66 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -22387,10 +24025,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "6fdfa68a-378a-4970-ae1f-33942b003e67")
 		(property "Reference" "J1"
 			(at 20.828 29.464 0)
@@ -22507,6 +24145,17 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 30.48 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 30.48 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -22666,7 +24315,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 220 OHM 1% 1/10W 0603"
 			(at 124.46 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -22678,6 +24327,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 124.46 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 124.46 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT220R"
+			(at 124.46 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 124.46 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 124.46 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -22915,7 +24608,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 5.1K OHM 1% 1/10W 0603"
 			(at 109.22 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -22927,6 +24620,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 109.22 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 109.22 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT5K10"
+			(at 109.22 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 109.22 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 109.22 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -23043,7 +24780,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7659cdec-c74e-4bf0-b13a-74bc8db69586")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR040"
 			(at 137.16 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -23104,7 +24841,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR041")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -23131,7 +24868,7 @@
 				)
 			)
 		)
-		(property "Value" "MP2338GTL-Z"
+		(property "Value" "MP2338"
 			(at 176.276 20.066 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23165,7 +24902,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "IC REG BUCK ADJ 3A SOT583"
 			(at 156.21 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -23177,6 +24914,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 156.21 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 156.21 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MP2338GTL-Z"
+			(at 156.21 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Monolithic Power Systems Inc."
+			(at 156.21 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOT-583"
 			(at 156.21 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -23227,12 +25008,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "786ff9fe-d91e-41ca-8f50-57efdfede877")
-		(property "Reference" "TP2"
+		(property "Reference" "TP3"
 			(at 128.016 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23299,13 +25080,24 @@
 				)
 			)
 		)
+		(property "Type" ""
+			(at 125.73 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6907bf3a-8ab0-405e-897c-367c57f1d618")
 		)
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "TP2")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -23366,7 +25158,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 1K OHM 1% 1/10W 0603"
 			(at 77.47 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -23378,6 +25170,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 77.47 19.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 77.47 19.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT1K00"
+			(at 77.47 19.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 77.47 19.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 77.47 19.05 90)
 			(hide yes)
 			(show_name no)
@@ -23415,7 +25251,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "797931b2-0f55-48f2-87bc-d05523c92885")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR029"
 			(at 198.12 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -23475,7 +25311,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR030")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -23536,7 +25372,7 @@
 				)
 			)
 		)
-		(property "Description" "USB to UART master bridge, QFN-24"
+		(property "Description" "IC USB TO UART BRIDGE QFN24"
 			(at 153.67 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -23548,6 +25384,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 153.67 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 153.67 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CP2102N-A02-GQFN24"
+			(at 153.67 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Silicon Labs"
+			(at 153.67 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "24-QFN (4x4)"
 			(at 153.67 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -23741,7 +25621,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74AHCT1G125DBVR"
+		(property "Value" "SN74AHCT1G125"
 			(at 100.33 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23774,7 +25654,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "IC BUFF 4.5V/5.5V SOT-23-5"
 			(at 100.33 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -23786,6 +25666,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 100.33 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 100.33 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74AHCT1G125DBVR"
+			(at 100.33 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 100.33 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOT-23-5"
 			(at 100.33 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -23832,7 +25756,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d3d9097-5f5a-4380-98d1-050f15ac7035")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR035"
 			(at 229.87 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -23893,7 +25817,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR036")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -24031,7 +25955,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 10UF 6.3V X7R 1206"
 			(at 252.73 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -24043,6 +25967,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 252.73 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 252.73 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31B106KQHNNNE"
+			(at 252.73 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 252.73 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
 			(at 252.73 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -24203,7 +26171,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 234.95 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -24215,6 +26183,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 234.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 234.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 234.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 234.95 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 234.95 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -24374,7 +26386,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 59.69 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -24386,6 +26398,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 59.69 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 59.69 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 59.69 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 59.69 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 59.69 175.26 90)
 			(hide yes)
 			(show_name no)
@@ -24545,7 +26601,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 15.24 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -24557,6 +26613,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 15.24 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 15.24 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 15.24 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 15.24 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 15.24 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -24637,7 +26737,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 4.7UF 16V X7R 1206"
 			(at 60.96 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -24649,6 +26749,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 60.96 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 60.96 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31B475KOHNFNE"
+			(at 60.96 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 60.96 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
 			(at 60.96 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -24695,7 +26839,7 @@
 				)
 			)
 		)
-		(property "Value" "USBLC6-2SC6"
+		(property "Value" "USBLC6"
 			(at 116.84 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24728,7 +26872,7 @@
 				)
 			)
 		)
-		(property "Description" "17V Clamp 5A (8/20µs) Ipp Tvs Diode Surface Mount SOT-23-6"
+		(property "Description" "TVS DIODE 5.25VWM 17VC SOT23-6"
 			(at 116.84 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -24813,6 +26957,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 116.84 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 116.84 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "USBLC6-2SC6"
+			(at 116.84 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 116.84 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOT-23-6"
 			(at 116.84 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -25064,7 +27252,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 210.82 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -25076,6 +27264,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 210.82 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 210.82 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 210.82 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 210.82 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 210.82 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -25427,7 +27659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94804d94-3fc5-4826-9051-8a01d31cefd7")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR027"
 			(at 119.38 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -25487,7 +27719,109 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR028")
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 275.59 53.34 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "9a5dcdd1-ac5c-4166-a1a6-0708d3dd0134")
+		(property "Reference" "TP2"
+			(at 277.368 47.752 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+12V"
+			(at 273.05 51.3079 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+			(at 270.51 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 275.59 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 275.59 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 275.59 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20a926ac-893c-4fdc-96a1-e4aa5a872ac5")
+		)
+		(instances
+			(project "lumenlab-pcb-v2"
+				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -25548,7 +27882,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 245.11 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -25560,6 +27894,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 245.11 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 245.11 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 245.11 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 245.11 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 245.11 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -25592,12 +27970,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9a88c1da-12cf-4d47-9332-240929dcebcd")
-		(property "Reference" "TP4"
+		(property "Reference" "TP5"
 			(at 20.066 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25664,13 +28042,24 @@
 				)
 			)
 		)
+		(property "Type" ""
+			(at 15.24 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "42751835-f5bd-43df-9a5b-bf619876ac34")
 		)
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "TP4")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -25763,10 +28152,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9c73f605-4885-4506-b249-4d17df96ebe2")
 		(property "Reference" "J2"
 			(at 123.952 77.978 0)
@@ -25823,6 +28212,17 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 124.46 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 124.46 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -25904,7 +28304,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 33 OHM 1% 1/10W 0603"
 			(at 85.09 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -25916,6 +28316,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 85.09 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 85.09 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT33R0"
+			(at 85.09 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 85.09 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 85.09 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -25996,7 +28440,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 5.1K OHM 1% 1/10W 0603"
 			(at 109.22 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -26008,6 +28452,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 109.22 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 109.22 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT5K10"
+			(at 109.22 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 109.22 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 109.22 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -26166,7 +28654,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 4.7UF 16V X7R 0805"
 			(at 119.38 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -26178,6 +28666,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 119.38 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 119.38 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71C475KE51L"
+			(at 119.38 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 119.38 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
 			(at 119.38 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -26338,7 +28870,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 146.05 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -26360,6 +28892,50 @@
 				)
 			)
 		)
+		(property "Type" "SMT"
+			(at 146.05 189.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 146.05 189.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 146.05 189.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 146.05 189.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ed09e87d-552b-4e82-b676-17919356d896")
 		)
@@ -26370,83 +28946,6 @@
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
 					(reference "C30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 280.67 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a58f4567-4a88-49dc-aaa4-c960ccf5783c")
-		(property "Reference" "#PWR027"
-			(at 280.67 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 281.178 128.016 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 280.67 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 280.67 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 280.67 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2e41cbe0-8b11-4e45-8383-38430133253a")
-		)
-		(instances
-			(project "lumenlab-pcb-v2"
-				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -26540,7 +29039,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a7476f61-18c8-4d9f-afb2-bdd3bbac4853")
 		(property "Reference" "H2"
 			(at 20.32 179.832 0)
@@ -26599,6 +29098,17 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 21.59 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 21.59 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -26676,7 +29186,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 22.1K OHM 1% 1/10W 0603"
 			(at 130.81 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -26688,6 +29198,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 130.81 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 130.81 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT22K1"
+			(at 130.81 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 130.81 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 130.81 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -26725,7 +29279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a87a1f84-8ef7-4862-9873-72f2949e99f9")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR041"
 			(at 154.94 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -26786,7 +29340,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR042")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -26847,7 +29401,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 191K OHM 1% 1/10W 0603"
 			(at 151.13 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -26859,6 +29413,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 151.13 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 151.13 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT191K"
+			(at 151.13 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 151.13 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 151.13 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -26937,7 +29535,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 124.46 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -26949,6 +29547,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 124.46 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 124.46 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 124.46 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 124.46 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 124.46 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -27086,7 +29728,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+		(property "Footprint" "2_Vendor_EMZS250ARA102:CAP_JA0_NIP"
 			(at 90.17 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -27108,7 +29750,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor, small US symbol"
+		(property "Description" "CAP ALUM 1000UF 20% 25V SMD"
 			(at 90.17 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -27120,6 +29762,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 90.17 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 90.17 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EMZS250ARA102MJA0G"
+			(at 90.17 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Chemi-Con"
+			(at 90.17 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "10.30 x 10.30mm"
 			(at 90.17 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -27308,10 +29994,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "aea45091-778e-41df-b984-00beb6efbaee")
 		(property "Reference" "J3"
 			(at 118.364 77.978 0)
@@ -27368,6 +30054,17 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 118.11 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 118.11 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -27649,7 +30346,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0f52f9f-93af-400e-9bd6-fb3ef0182ee0")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR032"
 			(at 17.78 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -27709,7 +30406,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR033")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -27749,7 +30446,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 215.9 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -27771,7 +30468,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 10UF 6.3V X7R 0805"
 			(at 215.9 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -27783,6 +30480,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 215.9 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 215.9 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR70J106KA73L"
+			(at 215.9 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 215.9 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
 			(at 215.9 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -27943,7 +30684,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 15.24 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -27955,6 +30696,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 15.24 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 15.24 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 15.24 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 15.24 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 15.24 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -28113,7 +30898,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 95.25 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -28125,6 +30910,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 95.25 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 95.25 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 95.25 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 95.25 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 95.25 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -28206,7 +31035,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 71.12 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -28218,6 +31047,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 71.12 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 71.12 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 71.12 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 71.12 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 71.12 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -28299,7 +31172,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 1K OHM 1% 1/10W 0603"
 			(at 140.97 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -28311,6 +31184,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 140.97 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 140.97 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT1K00"
+			(at 140.97 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 140.97 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 140.97 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -28391,7 +31308,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -28403,6 +31320,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 170.18 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 170.18 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 170.18 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 170.18 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 170.18 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -28483,7 +31444,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 229.87 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -28495,6 +31456,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 229.87 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 229.87 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 229.87 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 229.87 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 229.87 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -28573,7 +31578,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP0603 COG 300PF 2% 50V"
 			(at 252.73 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -28585,6 +31590,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 252.73 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GMC10CG301G50NT"
+			(at 252.73 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Cal-Chip Electronics, Inc."
+			(at 252.73 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 252.73 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 252.73 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -28710,7 +31759,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS2113APWR"
+		(property "Value" "TPS2113A"
 			(at 254 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28732,7 +31781,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2112a.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2113a.pdf"
 			(at 254 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -28743,7 +31792,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "IC OR CTRLR SRC SELECT 8TSSOP"
 			(at 254 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -28755,6 +31804,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 254 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 254 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS2113APWR"
+			(at 254 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 254 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "8-TSSOP"
 			(at 254 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -29014,7 +32107,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 140.97 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -29026,6 +32119,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 140.97 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 140.97 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 140.97 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 140.97 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 140.97 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -29132,7 +32269,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 62.23 33.02 0)
+		(at 60.96 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29143,7 +32280,7 @@
 		(fields_autoplaced yes)
 		(uuid "ce39b6cf-f95b-4fe7-9b90-08be17904073")
 		(property "Reference" "#GND03"
-			(at 62.23 39.37 0)
+			(at 60.96 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29154,7 +32291,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 62.23 38.1 0)
+			(at 60.96 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29165,7 +32302,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 33.02 0)
+			(at 60.96 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29176,7 +32313,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 33.02 0)
+			(at 60.96 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29187,7 +32324,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 62.23 33.02 0)
+			(at 60.96 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29264,7 +32401,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 59.69 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -29276,6 +32413,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 59.69 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 59.69 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 59.69 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 59.69 187.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 59.69 187.96 90)
 			(hide yes)
 			(show_name no)
@@ -29356,7 +32537,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 22UF 16V X7R 1210"
 			(at 207.01 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -29368,6 +32549,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 207.01 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 207.01 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL32B226MOJNNNE"
+			(at 207.01 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 207.01 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1210"
 			(at 207.01 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -29479,12 +32704,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d14b615d-864c-4463-b556-1d41515d6022")
-		(property "Reference" "TP6"
+		(property "Reference" "TP7"
 			(at 22.352 161.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29551,13 +32776,24 @@
 				)
 			)
 		)
+		(property "Type" ""
+			(at 24.13 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6397898a-f724-449b-9bd8-39c586388cbe")
 		)
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "TP6")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -29585,7 +32821,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SS8050-G NPN"
+		(property "Value" "SS8050-G"
 			(at 62.738 167.894 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29619,7 +32855,7 @@
 				)
 			)
 		)
-		(property "Description" "Bipolar transistor symbol for simulation only, substrate tied to the emitter"
+		(property "Description" "TRANS NPN 25V 1.5A SOT-23-3"
 			(at 67.31 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -29722,6 +32958,50 @@
 				)
 			)
 		)
+		(property "MPN" "SS8050-G "
+			(at 67.31 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Comchip Technology "
+			(at 67.31 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOT-23-3 "
+			(at 67.31 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 67.31 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fb64e356-dc40-4b73-9841-c66e9681e60a")
 		)
@@ -29752,7 +33032,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5011790-9389-4e2e-9387-dcd9d71e989c")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR036"
 			(at 95.25 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -29813,7 +33093,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR037")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -29826,10 +33106,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d5a91241-3cd8-489b-9b8b-84ab769b0a28")
 		(property "Reference" "TP1"
 			(at 122.428 23.622 0)
@@ -29888,6 +33168,17 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 120.65 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 120.65 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -29966,7 +33257,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 22UF 16V X7R 1210"
 			(at 27.94 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -29978,6 +33269,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 27.94 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 27.94 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL32B226MOJNNNE"
+			(at 27.94 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 27.94 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1210"
 			(at 27.94 82.55 90)
 			(hide yes)
 			(show_name no)
@@ -30114,7 +33449,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+		(property "Footprint" "2_Vendor_EMZS250ARA102:CAP_JA0_NIP"
 			(at 146.05 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -30136,7 +33471,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor, small US symbol"
+		(property "Description" "CAP ALUM 1000UF 20% 25V SMD"
 			(at 146.05 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -30148,6 +33483,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 146.05 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 146.05 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EMZS250ARA102MJA0G"
+			(at 146.05 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Chemi-Con"
+			(at 146.05 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "10.30 x 10.30mm"
 			(at 146.05 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -30228,7 +33607,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 231.14 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -30240,6 +33619,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 231.14 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 231.14 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 231.14 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 231.14 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 231.14 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -30321,7 +33744,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 165.1 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -30333,6 +33756,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 165.1 189.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 165.1 189.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 165.1 189.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 165.1 189.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 165.1 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -30493,7 +33960,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 10K OHM 1% 1/8W 0603"
 			(at 240.03 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -30505,6 +33972,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 240.03 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 240.03 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RNCP0603FTD10K0"
+			(at 240.03 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 240.03 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 240.03 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -30585,7 +34096,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 330 OHM 1% 1/10W 0603"
 			(at 118.11 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -30597,6 +34108,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 118.11 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 118.11 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT330R"
+			(at 118.11 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 118.11 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 118.11 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -30629,10 +34184,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e1ab4233-df7f-4a44-aa4a-4b655cbf8088")
 		(property "Reference" "RV2"
 			(at 194.31 151.13 0)
@@ -30733,6 +34288,17 @@
 				)
 			)
 		)
+		(property "Type" ""
+			(at 198.12 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aa9aac05-801c-4a74-af99-2024f2d58a23")
 		)
@@ -30806,7 +34372,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 250.19 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -30818,6 +34384,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 250.19 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 250.19 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 250.19 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 250.19 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 250.19 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -30898,7 +34508,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 499 OHM 1% 1/10W 0603"
 			(at 172.72 127 0)
 			(hide yes)
 			(show_name no)
@@ -30910,6 +34520,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 172.72 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 172.72 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT499R"
+			(at 172.72 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 172.72 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 172.72 127 90)
 			(hide yes)
 			(show_name no)
@@ -30942,10 +34596,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e22e1caf-759c-4794-a125-8b1f0cb5fe7c")
 		(property "Reference" "RV1"
 			(at 194.31 119.38 0)
@@ -31046,6 +34700,17 @@
 				)
 			)
 		)
+		(property "Type" ""
+			(at 198.12 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ae0ad3a7-b25e-4657-92b5-d365f6e258a4")
 		)
@@ -31119,7 +34784,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode, filled shape"
+		(property "Description" "LED BLUE CLEAR CHIP SMD"
 			(at 129.54 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -31142,6 +34807,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 129.54 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 129.54 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C171TBKT"
+			(at 129.54 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On Inc."
+			(at 129.54 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
 			(at 129.54 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -31302,7 +35011,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 47.5K OHM 1% 1/10W 0603"
 			(at 130.81 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -31314,6 +35023,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 130.81 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 130.81 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT47K5"
+			(at 130.81 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 130.81 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 130.81 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -31394,7 +35147,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode, filled shape"
+		(property "Description" "LED RED CLEAR SMD"
 			(at 20.32 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -31427,6 +35180,50 @@
 				)
 			)
 		)
+		(property "Type" "SMT"
+			(at 20.32 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C171KRKT"
+			(at 20.32 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On Inc."
+			(at 20.32 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 20.32 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ada0499f-eeb0-4026-af41-4934a9f23ffc")
 		)
@@ -31448,10 +35245,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "ebff8998-15c1-4ea7-8477-9b3b455faed7")
 		(property "Reference" "U5"
 			(at 204.216 85.598 0)
@@ -31509,6 +35306,17 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 203.2 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
 			(at 203.2 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -31632,100 +35440,6 @@
 		)
 	)
 	(symbol
-		(lib_id "1_Vendor_SMAJ15CA-tvs-diode:SMAJ15CA")
-		(at 60.96 30.48 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ee0719c1-23e4-44fa-a07d-01976b66cf6e")
-		(property "Reference" "D1"
-			(at 49.53 32.004 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SMAJ15CA TVS diode"
-			(at 39.624 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "2_Vendor_SMAJ15CA:SMASeries_LTF-M"
-			(at 60.96 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smaj-datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d"
-			(at 60.96 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 60.96 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SNAPEDA_PACKAGE_ID" ""
-			(at 60.96 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "02cbdc00-c07b-4973-af82-0fb341bfd8bc")
-		)
-		(pin "2"
-			(uuid "80cf916d-f048-4dbb-9aac-8b33cc597f8a")
-		)
-		(instances
-			(project "lumenlab-pcb-v2"
-				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 246.38 162.56 90)
 		(unit 1)
@@ -31780,7 +35494,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 100K OHM 1% 1/10W 0603"
 			(at 246.38 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -31792,6 +35506,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 246.38 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 246.38 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT100K"
+			(at 246.38 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 246.38 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 246.38 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -31872,7 +35630,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" "RES 49.9K OHM 1% 1/10W 0603"
 			(at 151.13 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -31884,6 +35642,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 151.13 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 151.13 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT49K9"
+			(at 151.13 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 151.13 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 151.13 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -32011,7 +35813,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SS8050-G NPN"
+		(property "Value" "SS8050-G"
 			(at 62.484 195.072 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32045,7 +35847,7 @@
 				)
 			)
 		)
-		(property "Description" "Bipolar transistor symbol for simulation only, substrate tied to the emitter"
+		(property "Description" "TRANS NPN 25V 1.5A SOT-23-3"
 			(at 67.31 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -32138,6 +35940,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 67.31 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SS8050-G "
+			(at 67.31 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Comchip Technology "
+			(at 67.31 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOT-23-3 "
+			(at 67.31 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
 			(at 67.31 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -32381,7 +36227,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "CAP CER 0.1UF 25V X7R 0603"
 			(at 210.82 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -32393,6 +36239,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 210.82 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 210.82 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B104K250CT"
+			(at 210.82 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin Technology Corporation"
+			(at 210.82 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
 			(at 210.82 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -32430,7 +36320,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa2a8e00-74a3-4e3f-9197-217b37908a82")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR037"
 			(at 172.72 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -32491,7 +36381,7 @@
 		(instances
 			(project "lumenlab-pcb-v2"
 				(path "/2d045da9-3430-412d-9b59-c1acb2d29754"
-					(reference "#PWR038")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -32504,10 +36394,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "fa7b22f2-391a-4505-ab50-8221f5b59c06")
 		(property "Reference" "J6"
 			(at 280.416 145.542 90)
@@ -32686,6 +36576,17 @@
 				)
 			)
 		)
+		(property "Type" ""
+			(at 280.67 148.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c97a5407-d70f-4733-8014-deb7666af828")
 		)
@@ -32834,7 +36735,7 @@
 				)
 			)
 		)
-		(property "Description" "MEC 5E single pole normally-open tactile switch"
+		(property "Description" "SWITCH TACTILE SPST-NO 0.05A 12V"
 			(at 146.05 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -32846,6 +36747,50 @@
 			)
 		)
 		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 146.05 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" "SMT"
+			(at 146.05 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TS18-5-25-SL-160-SMT-TR"
+			(at 146.05 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Same Sky (Formerly CUI Devices)"
+			(at 146.05 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "5.2 x 5.2 mm"
 			(at 146.05 185.42 0)
 			(hide yes)
 			(show_name no)
